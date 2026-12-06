@@ -45,6 +45,10 @@ lookup_value: the value you want to find (a product code, a name, an ID, etc.)
 lookup_array: the column to search in
 return_array: the column to return a value from
 
+Sometimes the value you want is to the left of the value you have. VLOOKUP cannot return left, but XLOOKUP can.
+
+=XLOOKUP(lookup_value, lookup_array, return_array, "if_not_found")
+
 VLOOKUP searches down a column to find a match. HLOOKUP does the same thing, but searches across a row instead. It's the right tool when your reference data is laid out in rows rather than columns.
 
 HLOOKUP syntax:
