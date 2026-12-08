@@ -59,3 +59,8 @@ lookup_value: the quarter name to search for
 table_array: the range that contains both the header row and the values row
 row_index_num: which row within the table to return a value from (1 = first row, 2 = second row)
 range_lookup: use FALSE for an exact match
+
+MATCH searches a single row or column for a value and returns its position as a number, not the value itself. 
+=MATCH(lookup_value, lookup_array, [match_type])
+On its own INDEX is handy when you already know a position. Its real power shows up when you pair it with MATCH, which finds a position for you. Together, INDEX and MATCH can look up values in any direction, including to the left, which is something VLOOKUP cannot do.
+syntax: =INDEX(array, row_num, [column_num])
