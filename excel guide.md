@@ -49,6 +49,9 @@ Sometimes the value you want is to the left of the value you have. VLOOKUP canno
 
 =XLOOKUP(lookup_value, lookup_array, return_array, "if_not_found")
 
+nested XLOOKUP
+=XLOOKUP(row_lookup, row_range, XLOOKUP(col_lookup, col_headers, data_range))
+
 VLOOKUP searches down a column to find a match. HLOOKUP does the same thing, but searches across a row instead. It's the right tool when your reference data is laid out in rows rather than columns.
 
 HLOOKUP syntax:
